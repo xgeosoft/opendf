@@ -1,0 +1,23 @@
+[package]
+name = "opendf"
+version = "0.1.0"
+edition = "2021"
+description = "Premium PDF reader & editor for Linux (AppImage)"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+eframe = "0.38"
+pdf_oxide = { version = "0.3", features = ["rendering"] }
+rfd = "0.15"
+arboard = "3"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+directories = "6"
+image = "0.25"
+log = "0.4"
+env_logger = "0.11"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
